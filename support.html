@@ -2,17 +2,32 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pillstep Support</title><meta name="description" content="Help and contact information for the Pillstep app.">
 <style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1d1d1f;--mute:#5f6368;--line:#e3e5e8;--card:#f6f7f9;--acc:#0b6b5d}
-@media(prefers-color-scheme:dark){:root{--bg:#121416;--fg:#eceef0;--mute:#a5abb1;--line:#2c3034;--card:#1b1e21;--acc:#6fd0bd}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 -apple-system,"PingFang SC","Helvetica Neue",Arial,sans-serif}
-header,main,footer{max-width:760px;margin:0 auto;padding:0 22px}
-header{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;padding-top:22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
-header b{font-size:19px;margin-right:auto}a{color:var(--acc)}h1{font-size:32px;line-height:1.3;margin:38px 0 12px}h2{font-size:22px;margin:34px 0 8px}
-.lang{color:var(--mute);margin-top:22px}.card{background:var(--card);border-radius:14px;padding:18px 22px;margin:18px 0}
-.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
-section[lang=zh-Hans]{border-top:1px solid var(--line);margin-top:56px}footer{color:var(--mute);font-size:14px;padding-top:26px;padding-bottom:44px;margin-top:56px;border-top:1px solid var(--line)}
+:root{color-scheme:light;--bg:#f8f5ef;--oat:#efe7da;--table:#ebe0cf;--light:#f7efe0;--card:#fff;--well:#e9e2d6;--ink:#24211d;--ink2:#5d554b;--line:#ded6c9;--strong:#cbbfae;--pri:#285a9e;--acc:#285a9e;--tint:#e0e9f5;--row:#4a80c8;--ok:#2b774a;--okbg:#e3f0e7;--box:#fffdf9;--boxl:#d8cdbc;--lid:rgba(182,208,238,.34);--lidl:#93b1d6;--sheen:rgba(255,255,255,.85);--sh:rgba(80,60,30,.16);--sh2:rgba(110,84,45,.17);--ph:#2f2b27;--scr:#f8f5ef;--photo:#e6ded1;--pw:#fffefb;--pwl:#c2b7a5;--po:#e6b566;--pol:#c29240;--pc:#e69a62;--glass:#f3f3ee;--glassl:#fff;--water:#dbe6ea;--leafsh:rgba(120,96,58,.13);--story:#e4ebf3}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1a1816;--oat:#211e1a;--table:#2b2621;--light:#352e26;--card:#2a2622;--well:#1f1c19;--ink:#f1ece4;--ink2:#bdb3a7;--line:#443e37;--strong:#5a5249;--pri:#3a6fbf;--acc:#86ade8;--tint:#20324c;--row:#6b9bdb;--ok:#6dbe8b;--okbg:#1e3326;--box:#3a342e;--boxl:#544b42;--lid:rgba(110,148,196,.26);--lidl:#6684aa;--sheen:rgba(255,255,255,.2);--sh:rgba(0,0,0,.3);--sh2:rgba(0,0,0,.3);--ph:#0c0b0a;--scr:#1a1816;--photo:#3a3530;--pw:#efe9de;--pwl:#a59a89;--po:#d9a653;--pol:#a87b30;--pc:#d98a52;--glass:#39352f;--glassl:#5c554c;--water:#3b464b;--leafsh:rgba(0,0,0,.2);--story:#1d2632}}
+:root[data-theme=light]{color-scheme:light;--bg:#f8f5ef;--oat:#efe7da;--table:#ebe0cf;--light:#f7efe0;--card:#fff;--well:#e9e2d6;--ink:#24211d;--ink2:#5d554b;--line:#ded6c9;--strong:#cbbfae;--pri:#285a9e;--acc:#285a9e;--tint:#e0e9f5;--row:#4a80c8;--ok:#2b774a;--okbg:#e3f0e7;--box:#fffdf9;--boxl:#d8cdbc;--lid:rgba(182,208,238,.34);--lidl:#93b1d6;--sheen:rgba(255,255,255,.85);--sh:rgba(80,60,30,.16);--sh2:rgba(110,84,45,.17);--ph:#2f2b27;--scr:#f8f5ef;--photo:#e6ded1;--pw:#fffefb;--pwl:#c2b7a5;--po:#e6b566;--pol:#c29240;--pc:#e69a62;--glass:#f3f3ee;--glassl:#fff;--water:#dbe6ea;--leafsh:rgba(120,96,58,.13);--story:#e4ebf3}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1a1816;--oat:#211e1a;--table:#2b2621;--light:#352e26;--card:#2a2622;--well:#1f1c19;--ink:#f1ece4;--ink2:#bdb3a7;--line:#443e37;--strong:#5a5249;--pri:#3a6fbf;--acc:#86ade8;--tint:#20324c;--row:#6b9bdb;--ok:#6dbe8b;--okbg:#1e3326;--box:#3a342e;--boxl:#544b42;--lid:rgba(110,148,196,.26);--lidl:#6684aa;--sheen:rgba(255,255,255,.2);--sh:rgba(0,0,0,.3);--sh2:rgba(0,0,0,.3);--ph:#0c0b0a;--scr:#1a1816;--photo:#3a3530;--pw:#efe9de;--pwl:#a59a89;--po:#d9a653;--pol:#a87b30;--pc:#d98a52;--glass:#39352f;--glassl:#5c554c;--water:#3b464b;--leafsh:rgba(0,0,0,.2);--story:#1d2632}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei","Noto Sans SC","Segoe UI","Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+a{color:var(--acc);text-underline-offset:.2em}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.top{display:flex;align-items:center;flex-wrap:wrap;gap:0 24px;max-width:1240px;margin:0 auto;padding:14px 28px}
+.brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;line-height:1.35;min-height:48px}
+.brand .zh{white-space:nowrap}
+.brand svg{width:34px;height:34px;flex:none}
+.top nav{display:flex;align-items:center;flex-wrap:wrap;gap:0 24px}
+.top nav a{color:var(--ink);text-decoration:none;font-size:17px;min-height:48px;display:inline-flex;align-items:center}
+.top nav a:hover{color:var(--acc);text-decoration:underline}
+.wrapbg{background:var(--table)}
+main{max-width:800px;margin:0 auto;padding:0 28px 88px}
+.lang{color:var(--ink2);margin:30px 0 0}.lang a{display:inline-flex;min-height:44px;align-items:center}
+h1{font-size:40px;line-height:1.28;margin:28px 0 14px}h2{font-size:25px;line-height:1.4;margin:42px 0 8px}p{margin:14px 0}li{margin:9px 0}ul{padding-left:1.3em}
+.card{background:var(--oat);border-radius:22px;padding:22px 28px;margin:24px 0}
+section[lang=zh-Hans]{border-top:1px solid var(--line);margin-top:72px;padding-top:12px}
+footer{background:var(--oat);color:var(--ink2);font-size:17px;padding:30px max(28px,calc((100% - 744px)/2)) 40px}
+@media(max-width:760px){body{font-size:18px}.top{padding:8px 20px 10px}.top nav{width:100%;gap:0 22px}.brand{font-size:17px}main{padding:0 20px 64px}h1{font-size:32px}h2{font-size:22px}.card{padding:18px 20px}footer{padding-left:20px;padding-right:20px}}
 </style></head><body>
-<header><b>Liaoning Chulian Technology Co., Ltd.</b><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></header>
+<header class="top"><a class="brand" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="var(--pri)"/><g fill="#fff"><rect x="7" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="7" y="18" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="18" width="9" height="9" rx="2.500"/></g></svg><span>Liaoning Chulian Technology Co., Ltd.</span></a><nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header>
 <main><p class="lang"><a href="#en">English</a> · <a href="#zh">中文</a></p>
 <section id="en" lang="en">
 <h1>Pillstep Support</h1>
