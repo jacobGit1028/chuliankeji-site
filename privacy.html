@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pillstep Privacy Policy</title><meta name="description" content="How Pillstep handles your information.">
+<script>(function(){var h=location.hash,l=h==='#en'?'en':h==='#zh'?'zh':'';try{l=l||localStorage.getItem('site-lang')||''}catch(e){l=l||''}if(l!=='zh'&&l!=='en')l=/^zh/i.test(navigator.language||'')?'zh':'en';document.documentElement.dataset.lang=l;document.documentElement.lang=l==='zh'?'zh-Hans':'en'})();</script>
 <style>
 :root{color-scheme:light;--bg:#f8f5ef;--oat:#efe7da;--table:#ebe0cf;--light:#f7efe0;--card:#fff;--well:#e9e2d6;--ink:#24211d;--ink2:#5d554b;--line:#ded6c9;--strong:#cbbfae;--pri:#285a9e;--acc:#285a9e;--tint:#e0e9f5;--row:#4a80c8;--ok:#2b774a;--okbg:#e3f0e7;--box:#fffdf9;--boxl:#d8cdbc;--lid:rgba(182,208,238,.34);--lidl:#93b1d6;--sheen:rgba(255,255,255,.85);--sh:rgba(80,60,30,.16);--sh2:rgba(110,84,45,.17);--ph:#2f2b27;--scr:#f8f5ef;--photo:#e6ded1;--pw:#fffefb;--pwl:#c2b7a5;--po:#e6b566;--pol:#c29240;--pc:#e69a62;--glass:#f3f3ee;--glassl:#fff;--water:#dbe6ea;--leafsh:rgba(120,96,58,.13);--story:#e4ebf3}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1a1816;--oat:#211e1a;--table:#2b2621;--light:#352e26;--card:#2a2622;--well:#1f1c19;--ink:#f1ece4;--ink2:#bdb3a7;--line:#443e37;--strong:#5a5249;--pri:#3a6fbf;--acc:#86ade8;--tint:#20324c;--row:#6b9bdb;--ok:#6dbe8b;--okbg:#1e3326;--box:#3a342e;--boxl:#544b42;--lid:rgba(110,148,196,.26);--lidl:#6684aa;--sheen:rgba(255,255,255,.2);--sh:rgba(0,0,0,.3);--sh2:rgba(0,0,0,.3);--ph:#0c0b0a;--scr:#1a1816;--photo:#3a3530;--pw:#efe9de;--pwl:#a59a89;--po:#d9a653;--pol:#a87b30;--pc:#d98a52;--glass:#39352f;--glassl:#5c554c;--water:#3b464b;--leafsh:rgba(0,0,0,.2);--story:#1d2632}}
@@ -18,16 +19,27 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .top nav{display:flex;align-items:center;flex-wrap:wrap;gap:0 24px}
 .top nav a{color:var(--ink);text-decoration:none;font-size:17px;min-height:48px;display:inline-flex;align-items:center}
 .top nav a:hover{color:var(--acc);text-decoration:underline}
-.wrapbg{background:var(--table)}
-main{max-width:800px;margin:0 auto;padding:0 28px 88px}
-.lang{color:var(--ink2);margin:30px 0 0}.lang a{display:inline-flex;min-height:44px;align-items:center}
-h1{font-size:40px;line-height:1.28;margin:28px 0 14px}h2{font-size:25px;line-height:1.4;margin:42px 0 8px}p{margin:14px 0}li{margin:9px 0}ul{padding-left:1.3em}
-.card{background:var(--oat);border-radius:22px;padding:22px 28px;margin:24px 0}
-section[lang=zh-Hans]{border-top:1px solid var(--line);margin-top:72px;padding-top:12px}
-footer{background:var(--oat);color:var(--ink2);font-size:17px;padding:30px max(28px,calc((100% - 744px)/2)) 40px}
-@media(max-width:760px){body{font-size:18px}.top{padding:8px 20px 10px}.top nav{width:100%;gap:0 22px}.brand{font-size:17px}main{padding:0 20px 64px}h1{font-size:32px}h2{font-size:22px}.card{padding:18px 20px}footer{padding-left:20px;padding-right:20px}}
+html[data-lang=zh] .en,html[data-lang=en] .zh,html[data-lang=zh] main section[lang=en],html[data-lang=en] main section[lang=zh-Hans],html[data-lang] p.lang{display:none}
+[hidden]{display:none!important}
+html:not([data-lang]) .brand{flex-wrap:wrap;gap:0 12px;padding:6px 0}
+.top nav a[aria-current]{color:var(--acc);font-weight:600}
+button.lang{font:inherit;font-size:17px;font-weight:600;color:var(--acc);background:none;border:1.5px solid var(--strong);border-radius:24px;min-height:48px;padding:0 20px;cursor:pointer}
+main{max-width:856px;margin:0 auto;padding:0 28px 96px}
+p.lang{padding:14px 0;margin:0}
+main section{scroll-margin-top:240px}
+h1{font-size:48px;line-height:1.22;letter-spacing:-.01em;text-wrap:balance;margin:0 0 40px;padding:72px 0 64px;background:var(--table);box-shadow:0 0 0 100vmax var(--table);clip-path:inset(0 -100vmax)}
+h2{font-size:26px;line-height:1.4;margin:52px 0 10px}p{margin:14px 0}li{margin:10px 0}ul{padding-left:1.3em}
+.card{background:var(--oat);border-radius:22px;padding:26px 30px;margin:28px 0}
+html:not([data-lang]) section[lang=zh-Hans]{margin-top:72px}
+footer{background:var(--oat);font-size:17px;color:var(--ink2)}
+footer .wrap{max-width:1240px;margin:0 auto;padding:30px 28px 36px;display:flex;flex-wrap:wrap;gap:8px 28px}
+footer .co{margin-right:auto}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:1080px){h1{font-size:42px}}
+@media(max-width:760px){body{font-size:18px}.top{padding:8px 20px 10px}.top nav{width:100%;gap:0 20px}.top nav button.lang{margin-left:auto;padding:0 16px;min-height:44px}.brand{font-size:17px}main{padding:0 20px 64px}h1{font-size:34px;padding:40px 0 36px;margin-bottom:28px}h2{font-size:22px;margin-top:42px}.card{padding:22px}footer .wrap{padding-left:20px;padding-right:20px}}
 </style></head><body>
-<header class="top"><a class="brand" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="var(--pri)"/><g fill="#fff"><rect x="7" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="7" y="18" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="18" width="9" height="9" rx="2.500"/></g></svg><span>Liaoning Chulian Technology Co., Ltd.</span></a><nav><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav></header>
+<header class="top"><a class="brand" href="./"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="var(--pri)"/><g fill="#fff"><rect x="7" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="7" width="9" height="9" rx="2.500" opacity=".55"/><rect x="7" y="18" width="9" height="9" rx="2.500" opacity=".55"/><rect x="18" y="18" width="9" height="9" rx="2.500"/></g></svg><span class="zh" lang="zh-Hans">辽宁触链科技有限公司</span><span class="en" lang="en">Liaoning Chulian Technology Co., Ltd.</span></a>
+<nav><a class="zh" lang="zh-Hans" href="./">首页</a><a class="en" lang="en" href="./">Home</a><a class="zh" lang="zh-Hans" data-page="privacy.html" href="privacy.html" aria-current="page">隐私政策</a><a class="en" lang="en" data-page="privacy.html" href="privacy.html" aria-current="page">Privacy</a><a class="zh" lang="zh-Hans" data-page="support.html" href="support.html">技术支持</a><a class="en" lang="en" data-page="support.html" href="support.html">Support</a><button type="button" class="lang" id="lang" hidden><span class="zh" lang="en">English</span><span class="en" lang="zh-Hans">中文</span></button></nav></header>
 <main><p class="lang"><a href="#en">English</a> · <a href="#zh">中文</a></p>
 <section id="en" lang="en">
 <h1>Pillstep Privacy Policy</h1>
@@ -141,5 +153,17 @@ footer{background:var(--oat);color:var(--ink2);font-size:17px;padding:30px max(2
 <p>辽宁触链科技有限公司。邮箱：support@chuliankeji.cn</p>
 <p>问题、投诉和个人信息方面的请求，都发到这个邮箱，我们会在 15 个工作日内答复。</p>
 </section></main>
-<footer>© 2026 Liaoning Chulian Technology Co., Ltd. · 辽宁触链科技有限公司<br><a href="mailto:support@chuliankeji.cn">support@chuliankeji.cn</a></footer>
-</body></html>
+<footer><div class="wrap"><span class="co">© 2026 辽宁触链科技有限公司<br>Liaoning Chulian Technology Co., Ltd.</span><a class="zh" lang="zh-Hans" data-page="privacy.html" href="privacy.html">隐私政策</a><a class="en" lang="en" data-page="privacy.html" href="privacy.html">Privacy</a><a class="zh" lang="zh-Hans" data-page="support.html" href="support.html">技术支持</a><a class="en" lang="en" data-page="support.html" href="support.html">Support</a></div></footer>
+<script>
+(function(){
+var root=document.documentElement,btn=document.getElementById('lang');
+function save(l){try{localStorage.setItem('site-lang',l)}catch(e){/* 存不了就只在这一页生效 */}}
+function setLang(l){root.dataset.lang=l;root.lang=l==='zh'?'zh-Hans':'en';document.title=document.querySelector('#'+l+' h1').textContent;
+var a=document.querySelectorAll('a[data-page]');for(var i=0;i<a.length;i++)a[i].setAttribute('href',a[i].dataset.page+'#'+l)}
+function fromHash(){var h=location.hash.slice(1);if(h==='zh'||h==='en'){setLang(h);save(h)}}
+setLang(root.dataset.lang||'zh');fromHash();
+btn.hidden=false;
+btn.addEventListener('click',function(){var l=root.dataset.lang==='zh'?'en':'zh';setLang(l);save(l);try{history.replaceState(null,'','#'+l)}catch(e){/* 地址栏改不了不影响显示 */}window.scrollTo(0,0)});
+window.addEventListener('hashchange',fromHash);
+})();
+</script></body></html>
